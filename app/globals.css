@@ -1,26 +1,54 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* GLRU Color Palette */
+  --bg-base: #1a0608;
+  --bg-card: #2d0d10;
+  --bg-card-hover: #3a1015;
+  --bg-input: #3d1215;
+  --bg-section-header: #4a1620;
+
+  --accent-gold: #c8922a;
+  --accent-gold-light: #e0a93a;
+  --accent-red: #c0392b;
+  --accent-red-bright: #e74c3c;
+  --accent-green: #27ae60;
+
+  --text-primary: #f0e0d0;
+  --text-muted: #8a6060;
+  --text-label: #a07060;
+  --text-score: #c8922a;
+  --text-score-dim: #6a4040;
+
+  --border-subtle: #4a1a1a;
+  --border-card: #5a2020;
+
+  --tab-active: #c8922a;
+  --tab-inactive: #6a4040;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+html,
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  font-family: "Inter", "Segoe UI", sans-serif;
+  min-height: 100vh;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-base);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-card);
+  border-radius: 2px;
 }
